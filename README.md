@@ -10,6 +10,7 @@
 | **微博受限内容：直接查看 + 收藏管理** | 隐藏收藏列表中的二维码入口，增加直接查看链接，并在悬停时预览微博正文、图片和视频 | 1.0.0 | [安装脚本](https://raw.githubusercontent.com/solarpowerinncr/my-userscripts/master/weibo-mobile-only-tools.user.js) · [查看源码](https://github.com/solarpowerinncr/my-userscripts/blob/master/weibo-mobile-only-tools.user.js) |
 | **Read Frog 悬浮按钮触控拖动修复** | 修复 Read Frog 的悬浮按钮在安卓浏览器上无法拖动的问题 | 1.0.0 | [安装脚本](https://raw.githubusercontent.com/solarpowerinncr/my-userscripts/master/read-frog-floating-button-fix.user.js) · [查看源码](https://github.com/solarpowerinncr/my-userscripts/blob/master/read-frog-floating-button-fix.user.js) |
 | **📘极速翻页丨无动画全屏切换丨墨水屏电子屏优化** | 添加类似einkbro的翻页按钮，适配墨水屏 | 1.0.0 | [安装脚本](https://raw.githubusercontent.com/solarpowerinncr/my-userscripts/master/no-animation-full-screen-switching-custom-floating-window.user.js) · [查看源码](https://github.com/solarpowerinncr/my-userscripts/blob/master/no-animation-full-screen-switching-custom-floating-window.user.js) |
+| **Trekiverse TXT 段落重排** | 合并存档正文段内的硬换行，保留段落边界和存档头 | 1.0.0 | [安装脚本](https://raw.githubusercontent.com/solarpowerinncr/my-userscripts/master/trekiverse-txt-reflow.user.js) · [查看源码](https://github.com/solarpowerinncr/my-userscripts/blob/master/trekiverse-txt-reflow.user.js) |
 
 ## 安装方法
 
